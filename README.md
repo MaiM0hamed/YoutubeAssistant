@@ -1,27 +1,98 @@
-# YouTube Assistant
-Now lets work on a new app: "Youtube assisstant". This app is the same as Chat with PDF, except that the extra context is provided as youtube url. We need to transcribe it into text first. From there, all should work the same as RAG model with vector db we just built.
+````md
+# 🎥 YouTube RAG Chatbot with Streamlit
 
-YouTube Assistant is a chatbot application that leverages the power of large language models to provide contextual responses based on content extracted from YouTube videos. This application is built using Streamlit, LangChain, and OpenAI's GPT models.
+An AI-powered chatbot that allows users to interact with YouTube videos using Retrieval-Augmented Generation (RAG), OpenAI, LangChain, and FAISS.
 
-## Features
+---
 
-- **YouTube Transcript Extraction**: Automatically extracts transcripts from YouTube videos using the LangChain library's `YoutubeLoader`.
-- **RAG Model Integration**: Utilizes Retrieval-Augmented Generation for enhanced chatbot responses based on the YouTube video's context.
-- **Interactive Chat Interface**: Built with Streamlit, allowing for easy interaction and a user-friendly experience.
-- **Vector Database Creation**: Transforms extracted text into a searchable vector database using FAISS for efficient context retrieval.
+## 🚀 Features
 
-## How It Works
+- Extract transcripts from YouTube videos
+- Create embeddings using OpenAI Embeddings
+- Store data in a FAISS vector database
+- Retrieve relevant context for user questions
+- Stream AI-generated responses
+- Interactive Streamlit interface
+- Support for multiple OpenAI models
 
-1. **Enter YouTube URL**: Users can input the URL of a YouTube video in the provided text box.
-2. **Extract Transcript**: The application processes the video to extract its transcript, which is then used as context for the chatbot.
-3. **Chat Interaction**: Users can interact with the chatbot, which uses the extracted video transcript to provide contextually relevant responses.
+---
 
-## Setup and Installation
+## 🛠️ Technologies
 
-Follow the instructions in the main repo
+- Python
+- Streamlit
+- OpenAI API
+- LangChain
+- FAISS
+- YouTubeLoader
 
-## Running the Application
-Launch the application by running the Streamlit server:
+---
+
+## 📂 Project Workflow
+
+1. Enter a YouTube video URL
+2. Extract transcript text
+3. Split text into chunks
+4. Generate embeddings
+5. Store embeddings in FAISS
+6. Ask questions about the video
+7. Retrieve relevant context
+8. Generate AI answers
+
+---
+
+## 📦 Installation
+
+Install the required dependencies:
+
+```bash
+pip install streamlit openai langchain faiss-cpu
+````
+
+---
+
+## 🔑 Setup API Key
+
+Create a `.streamlit/secrets.toml` file and add:
+
+```toml
+OPENAI_API_KEY="your_api_key"
 ```
-streamlit run youtube_assistant.py
+
+---
+
+## ▶️ Run the Application
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 💬 Example Questions
+
+* "What is the main topic of the video?"
+* "Summarize the video."
+* "What did the speaker say about AI?"
+* "Explain the key concepts discussed."
+
+---
+
+## 📸 Interface
+
+The application provides:
+
+* Sidebar controls
+* Video URL input
+* Vector database creation
+* Chat interface
+* Relevant context display
+
+---
+
+## 📄 License
+
+This project is open-source and available for educational purposes.
+
+```
 ```
