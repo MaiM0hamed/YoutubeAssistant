@@ -92,7 +92,7 @@ The application provides:
 
 ## 📄 License
 
-This project is open-source and available for educational purposes.
+This project is open-source 
 
 ```
 ```
