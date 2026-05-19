@@ -215,7 +215,7 @@ You can deploy the app using:
 
 ---
 
-# 📁 Suggested Project Structure
+# 📁  Project Structure
 
 ```text
 project/
